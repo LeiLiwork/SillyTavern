@@ -84,7 +84,7 @@
         "seedrandom": "^3.0.5",
         "showdown": "^2.1.0",
         "sillytavern-transformers": "2.14.6",
-        "simple-git": "^3.33.0",
+        "simple-git": "^3.36.0",
         "slidetoggle": "^4.0.0",
         "tiktoken": "^1.0.22",
         "url-join": "^5.0.0",
@@ -102,11 +102,14 @@
     },
     "overrides": {
         "vectra": {
-            "openai": "^4.17.0"
+            "openai": "^4.17.0",
+            "axios": "^1.16.0"
         },
         "node-fetch": {
             "whatwg-url": "^14.0.0"
-        }
+        },
+        "fast-uri": "^3.1.2",
+        "protobufjs": "^7.5.6"
     },
     "name": "sillytavern",
     "type": "module",
